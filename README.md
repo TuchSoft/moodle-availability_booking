@@ -14,7 +14,7 @@
 # Restriction by scheduler booking (availability_booking) \- Moodle Plugin
 
 [![ci](https://github.com/TuchSoft/moodle-availability_booking/actions/workflows/build.yml/badge.svg)](https://github.com/TuchSoft/moodle-availability_booking/actions/workflows/build.yml)
-[![License: LGPL v3](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
+[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Copyright: Tuchsoft](https://img.shields.io/badge/%C2%A9-Tuchsoft-7519e2.svg)](https://tuchsoft.com)
 
 Require students to book a slot in a scheduler 
@@ -54,3 +54,8 @@ Contributions, issues and feature requests are welcome!
 Please submit bugs and feature requests as **[new GitHub issues](https://github.com/tuchsoft/moodle-availability_booking/issues/new)**.
 Provide a **meaningful description** with relevant information to help us understand and address the issue effectively.
 
+## License
+
+GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
+
+Copyright 2025 TuchSoft OÜ.
